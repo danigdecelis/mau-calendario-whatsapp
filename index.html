@@ -1,0 +1,289 @@
+<meta charset="utf-8">
+<title>MAU · Calendario de WhatsApp · septiembre 2026</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=IBM+Plex+Mono:wght@400;500;600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+
+<style>
+  :root{
+    --paper:#EEEDE7;
+    --ink:#17191C;
+    --ink-soft:#5A5E64;
+    --rule:#C9C7BF;
+    --audio:#8A4B32;
+    --video:#3F5B8C;
+    --poll:#2E6A55;
+    --react:#7A5C9E;
+    --warn:#9A7318;
+    --band:#17191C;
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Inter',system-ui,sans-serif;
+    font-size:12px;
+    line-height:1.35;
+    padding:22px 26px 26px;
+    -webkit-font-smoothing:antialiased;
+  }
+  .sheet{max-width:1180px;margin:0 auto}
+
+  header{
+    display:flex;align-items:flex-end;justify-content:space-between;
+    gap:24px;padding-bottom:10px;border-bottom:2px solid var(--ink);
+  }
+  h1{
+    font-family:'Instrument Serif',Georgia,serif;
+    font-weight:400;font-size:34px;line-height:0.95;letter-spacing:-0.01em;
+  }
+  h1 em{font-style:italic;color:var(--ink-soft)}
+  .meta{
+    font-family:'IBM Plex Mono',monospace;font-size:10.5px;
+    text-align:right;color:var(--ink-soft);letter-spacing:0.02em;
+  }
+  .meta b{color:var(--ink);font-weight:600}
+
+  .legend{
+    display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;
+    padding:8px 0 12px;border-bottom:1px solid var(--rule);
+    font-family:'IBM Plex Mono',monospace;font-size:10px;color:var(--ink-soft);
+  }
+  .key{display:inline-flex;align-items:center;gap:5px}
+  .dot{width:9px;height:9px;border-radius:2px;display:inline-block}
+  .dot.a{background:var(--audio)}
+  .dot.v{background:var(--video)}
+  .dot.p{background:var(--poll)}
+  .dot.r{background:var(--react);border-radius:50%}
+  .dot.t{background:var(--ink-soft);opacity:.35}
+  .dot.i{background:transparent;border:1.5px solid var(--ink-soft)}
+
+  .cols{display:grid;grid-template-columns:1fr 1fr;gap:0 34px;margin-top:14px}
+  .col{min-width:0}
+
+  .block{
+    font-family:'Instrument Serif',Georgia,serif;
+    font-size:17px;letter-spacing:0.01em;
+    padding:12px 0 4px;
+  }
+  .block span{
+    font-family:'IBM Plex Mono',monospace;font-size:9.5px;
+    color:var(--ink-soft);letter-spacing:0.06em;text-transform:uppercase;
+    margin-left:8px;
+  }
+  .block:first-child{padding-top:0}
+
+  table{width:100%;border-collapse:collapse;table-layout:fixed}
+  td{padding:3.5px 0;vertical-align:baseline;border-bottom:1px solid var(--rule)}
+  tr.day-first td{border-top:1px solid var(--ink)}
+  tr.day-first td.date{font-weight:600;color:var(--ink)}
+
+  td.date{
+    width:62px;font-family:'IBM Plex Mono',monospace;font-size:10px;
+    color:transparent;letter-spacing:0.01em;white-space:nowrap;
+  }
+  td.time{
+    width:44px;font-family:'IBM Plex Mono',monospace;font-size:10px;
+    color:var(--ink-soft);white-space:nowrap;
+  }
+  td.num{
+    width:22px;font-family:'IBM Plex Mono',monospace;font-size:10px;
+    color:var(--ink-soft);
+  }
+  td.name{font-size:11.5px;line-height:1.25;padding-right:6px}
+  td.name b{font-weight:600}
+  td.name i{font-style:normal;color:var(--ink-soft)}
+  td.fmt{width:26px;text-align:right;white-space:nowrap}
+
+  .auto td.time{color:var(--ink);font-weight:500}
+  .flag{color:var(--warn);font-weight:600;font-family:'IBM Plex Mono',monospace;font-size:10px}
+  .em{color:var(--ink-soft);font-family:'IBM Plex Mono',monospace;font-size:9px;letter-spacing:.03em}
+
+  .band{
+    background:var(--band);color:var(--paper);
+    margin:14px 0 0;padding:9px 12px;
+    display:flex;align-items:baseline;justify-content:space-between;gap:12px;
+  }
+  .band .t{font-family:'Instrument Serif',Georgia,serif;font-size:19px}
+  .band .d{font-family:'IBM Plex Mono',monospace;font-size:10.5px;letter-spacing:0.05em;opacity:.85}
+
+  .clocks{
+    margin-top:16px;border-top:2px solid var(--ink);padding-top:10px;
+    display:grid;grid-template-columns:repeat(4,1fr);gap:16px;
+  }
+  .clock{border-left:2px solid var(--ink);padding-left:9px}
+  .clock .h{font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:0.06em;text-transform:uppercase;color:var(--ink-soft)}
+  .clock .v{font-family:'Instrument Serif',Georgia,serif;font-size:16px;margin-top:1px}
+
+  .notes{
+    margin-top:14px;padding-top:9px;border-top:1px solid var(--rule);
+    display:grid;grid-template-columns:1fr 1fr;gap:4px 30px;
+    font-size:10.5px;color:var(--ink-soft);
+  }
+  .notes b{color:var(--warn);font-family:'IBM Plex Mono',monospace;font-size:9.5px;letter-spacing:0.04em}
+
+  @media print{
+    @page{size:A4 landscape;margin:9mm}
+    body{padding:0;background:#fff;font-size:8.4px}
+    h1{font-size:25px}
+    .block{font-size:13px;padding:8px 0 3px}
+    td.name{font-size:8.4px}
+    td.date,td.time,td.num{font-size:7.6px}
+    .band .t{font-size:14px}
+    .clock .v{font-size:12px}
+    .notes{font-size:7.8px}
+  }
+  @media (max-width:820px){
+    .cols{grid-template-columns:1fr}
+    .clocks{grid-template-columns:1fr 1fr}
+    .notes{grid-template-columns:1fr}
+  }
+</style>
+
+<div class="sheet">
+
+  <header>
+    <h1>Calendario de WhatsApp<br><em>MAU · promoción septiembre 2026</em></h1>
+    <div class="meta">
+      <b>57 piezas</b> · 7 sep → 30 sep<br>
+      <b>20 audios · 6 vídeos · 3 encuestas · 3 reacciones</b><br>
+      Evento <b>mar 22 sep · 19:00</b> · hora de España
+    </div>
+  </header>
+
+  <div class="legend">
+    <span class="key"><span class="dot a"></span> Audio de Borja</span>
+    <span class="key"><span class="dot v"></span> Vídeo selfie</span>
+    <span class="key"><span class="dot p"></span> Encuesta</span>
+    <span class="key"><span class="dot r"></span> Petición de reacción</span>
+    <span class="key"><span class="dot i"></span> Imagen + texto</span>
+    <span class="key"><span class="dot t"></span> Texto</span>
+    <span class="key">Todo son difusiones con fecha y hora. Solo la 01 se fija arriba.</span>
+  </div>
+
+  <div class="cols">
+
+    <!-- ================= COLUMNA IZQUIERDA ================= -->
+    <div class="col">
+
+      <div class="block">Entrada <span>el grupo se llena a goteo · 7 → 13 sep</span></div>
+      <table>
+        <tr class="day-first auto"><td class="date">lun 7</td><td class="time">09:00</td><td class="num">01</td><td class="name"><b>La bienvenida</b> <i>· se fija arriba y no se reenvía</i></td><td class="fmt"><span class="dot i"></span><span class="dot r"></span></td></tr>
+        <tr class="day-first"><td class="date">mié 9</td><td class="time">12:00</td><td class="num">02</td><td class="name"><b>La encuesta, por otro lado</b></td><td class="fmt"><span class="dot t"></span></td></tr>
+        <tr><td class="date">mié 9</td><td class="time">12:01</td><td class="num">03</td><td class="name"><b>Por qué merece la pena rellenarla</b></td><td class="fmt"><span class="dot v"></span></td></tr>
+        <tr class="day-first"><td class="date">vie 11</td><td class="time">19:00</td><td class="num">04</td><td class="name"><b>“No tengo tiempo”</b> <i>· falsa creencia 1</i></td><td class="fmt"><span class="dot a"></span></td></tr>
+        <tr class="day-first"><td class="date">dom 13</td><td class="time">12:00</td><td class="num">05</td><td class="name"><b>“Mi infancia fue normal”</b> <i>· falsa creencia 2</i></td><td class="fmt"><span class="dot a"></span></td></tr>
+        <tr><td class="date">dom 13</td><td class="time">20:00</td><td class="num">06</td><td class="name"><b>La hoja de ruta</b> <i>· anuncia la semana</i></td><td class="fmt"><span class="dot t"></span></td></tr>
+      </table>
+
+      <div class="block">Calentamiento <span>14 → 20 sep · el grupo ya está lleno</span></div>
+      <table>
+        <tr class="day-first"><td class="date">lun 14</td><td class="time">12:00</td><td class="num">07</td><td class="name"><b>Presenta la votación</b></td><td class="fmt"><span class="dot t"></span></td></tr>
+        <tr><td class="date">lun 14</td><td class="time">12:01</td><td class="num">08</td><td class="name"><b>Qué trabajamos a fondo el 22</b></td><td class="fmt"><span class="dot p"></span></td></tr>
+        <tr class="day-first"><td class="date">mar 15</td><td class="time">18:00</td><td class="num">09</td><td class="name"><b>El resultado de la votación</b></td><td class="fmt"><span class="dot a"></span></td></tr>
+        <tr class="day-first"><td class="date">mié 16</td><td class="time">21:30</td><td class="num">10</td><td class="name"><b>El audio de origen</b> <i>· los 19 años</i> <span class="flag">▲ una toma</span></td><td class="fmt"><span class="dot a"></span><span class="dot r"></span></td></tr>
+        <tr class="day-first"><td class="date">jue 17</td><td class="time">19:00</td><td class="num">11</td><td class="name"><b>“Yo ya soy así”</b> <i>· falsa creencia 3</i></td><td class="fmt"><span class="dot a"></span></td></tr>
+        <tr class="day-first"><td class="date">vie 18</td><td class="time">19:00</td><td class="num">12</td><td class="name"><b>“El problema es el otro”</b> <i>· falsa creencia 4</i></td><td class="fmt"><span class="dot a"></span></td></tr>
+        <tr class="day-first"><td class="date">sáb 19</td><td class="time">11:00</td><td class="num">13</td><td class="name"><b>“Mirar atrás es victimismo”</b> <i>· falsa creencia 5</i></td><td class="fmt"><span class="dot a"></span></td></tr>
+        <tr><td class="date">sáb 19</td><td class="time">19:00</td><td class="num">14</td><td class="name"><b>Te enseño lo que estoy preparando</b></td><td class="fmt"><span class="dot v"></span></td></tr>
+        <tr class="day-first"><td class="date">dom 20</td><td class="time">12:00</td><td class="num">15</td><td class="name"><b>El documento cerrado</b> <span class="flag">▲ única vía</span></td><td class="fmt"><span class="dot a"></span></td></tr>
+        <tr><td class="date">dom 20</td><td class="time">22:00</td><td class="num">16</td><td class="name"><b>El alquiler del personaje</b> <i>· cierre</i></td><td class="fmt"><span class="dot a"></span></td></tr>
+      </table>
+
+      <div class="block">El día del directo <span>21 → 22 sep · aquí ya no se argumenta</span></div>
+      <table>
+        <tr class="day-first"><td class="date">lun 21</td><td class="time">09:00</td><td class="num">17</td><td class="name"><b>¿Te veo mañana?</b></td><td class="fmt"><span class="dot p"></span></td></tr>
+        <tr><td class="date">lun 21</td><td class="time">09:05</td><td class="num">18</td><td class="name"><b>Mañana hay cita</b> <i>· contador</i></td><td class="fmt"><span class="dot i"></span></td></tr>
+        <tr><td class="date">lun 21</td><td class="time">14:00</td><td class="num">19</td><td class="name"><b>La encuesta se cierra hoy</b></td><td class="fmt"><span class="dot t"></span></td></tr>
+        <tr><td class="date">lun 21</td><td class="time">20:00</td><td class="num">20</td><td class="name"><b>La verdad incómoda</b></td><td class="fmt"><span class="dot v"></span></td></tr>
+        <tr><td class="date">lun 21</td><td class="time">21:30</td><td class="num">21</td><td class="name"><b>El sí en voz alta</b></td><td class="fmt"><span class="dot t"></span><span class="dot r"></span></td></tr>
+        <tr class="day-first"><td class="date">mar 22</td><td class="time">08:00</td><td class="num">22</td><td class="name"><b>Hoy es el día</b> <i>· bloquea el hueco</i></td><td class="fmt"><span class="dot i"></span></td></tr>
+        <tr><td class="date">mar 22</td><td class="time">12:00</td><td class="num">23</td><td class="name"><b>Siete horas</b></td><td class="fmt"><span class="dot t"></span></td></tr>
+        <tr><td class="date">mar 22</td><td class="time">14:00</td><td class="num">24</td><td class="name"><b>La contraseña se da dentro</b> <i>· reordena agendas</i></td><td class="fmt"><span class="dot i"></span><span class="dot a"></span></td></tr>
+        <tr><td class="date">mar 22</td><td class="time">16:30</td><td class="num">25</td><td class="name"><b>Dos horas y media</b></td><td class="fmt"><span class="dot t"></span></td></tr>
+        <tr><td class="date">mar 22</td><td class="time">18:10</td><td class="num">26</td><td class="name"><b>EL ENLACE</b> <i>· el mensaje del día</i></td><td class="fmt"><span class="dot i"></span></td></tr>
+        <tr><td class="date">mar 22</td><td class="time">18:45</td><td class="num">27</td><td class="name"><b>Quince minutos</b></td><td class="fmt"><span class="dot t"></span></td></tr>
+        <tr><td class="date">mar 22</td><td class="time">19:00</td><td class="num">28</td><td class="name"><b>Estamos dentro</b></td><td class="fmt"><span class="dot i"></span></td></tr>
+        <tr><td class="date">mar 22</td><td class="time">19:30</td><td class="num">29</td><td class="name"><b>Rescate del que llega tarde</b></td><td class="fmt"><span class="dot i"></span></td></tr>
+        <tr><td class="date">mar 22</td><td class="time">20:15</td><td class="num">30</td><td class="name"><b>LA CONTRASEÑA</b> <span class="flag">▲ en vivo</span></td><td class="fmt"><span class="dot t"></span></td></tr>
+        <tr><td class="date">mar 22</td><td class="time">20:45</td><td class="num">31</td><td class="name"><b>Último rescate</b></td><td class="fmt"><span class="dot t"></span></td></tr>
+      </table>
+
+      <div class="band">
+        <span class="t">El directo</span>
+        <span class="d">MARTES 22 · 19:00 · ABRE CARRITO</span>
+      </div>
+
+    </div>
+
+    <!-- ================= COLUMNA DERECHA ================= -->
+    <div class="col">
+
+      <div class="block">La venta y el cierre <span>carrito abierto · cierra mar 29 a las 23:59</span></div>
+      <table>
+        <tr class="day-first"><td class="date">mar 22</td><td class="time">22:15</td><td class="num">32</td><td class="name"><b>Acabo de cerrar la cámara</b> <span class="flag">▲ esa noche</span></td><td class="fmt"><span class="dot a"></span></td></tr>
+
+        <tr class="day-first"><td class="date">mié 23</td><td class="time">10:00</td><td class="num">33</td><td class="name"><b>El replay y el carrito</b></td><td class="fmt"><span class="dot i"></span></td></tr>
+        <tr><td class="date">mié 23</td><td class="time">20:30</td><td class="num">34</td><td class="name"><b>Presenta el vídeo</b></td><td class="fmt"><span class="dot t"></span></td></tr>
+        <tr><td class="date">mié 23</td><td class="time">20:31</td><td class="num">35</td><td class="name"><b>Gracias, y lo que hay</b> <i>· 80 % gratitud</i></td><td class="fmt"><span class="dot v"></span></td></tr>
+
+        <tr class="day-first"><td class="date">jue 24</td><td class="time">11:00</td><td class="num">36</td><td class="name"><b>La grabación se cae hoy</b></td><td class="fmt"><span class="dot t"></span></td></tr>
+        <tr><td class="date">jue 24</td><td class="time">18:00</td><td class="num">37</td><td class="name"><b>“Me van a vender”</b> <i>· falsa creencia 6</i></td><td class="fmt"><span class="dot a"></span></td></tr>
+
+        <tr class="day-first"><td class="date">vie 25</td><td class="time">10:00</td><td class="num">38</td><td class="name"><b>Barcelona, qué es</b></td><td class="fmt"><span class="dot i"></span></td></tr>
+        <tr><td class="date">vie 25</td><td class="time">16:00</td><td class="num">39</td><td class="name"><b>Por qué presencial</b></td><td class="fmt"><span class="dot a"></span></td></tr>
+        <tr><td class="date">vie 25</td><td class="time">21:00</td><td class="num">40</td><td class="name"><b>La aritmética de las cien sillas</b></td><td class="fmt"><span class="dot i"></span></td></tr>
+        <tr><td class="date">vie 25</td><td class="time">23:30</td><td class="num">41</td><td class="name"><b>Media hora, y buenas noches</b></td><td class="fmt"><span class="dot t"></span></td></tr>
+
+        <tr class="day-first"><td class="date">sáb 26</td><td class="time">12:00</td><td class="num">42</td><td class="name"><b>El espejo</b> <i>· qué has dejado a medias</i></td><td class="fmt"><span class="dot p"></span></td></tr>
+        <tr><td class="date">sáb 26</td><td class="time">20:00</td><td class="num">43</td><td class="name"><b>No fue falta de voluntad</b> <i>· estabas solo</i></td><td class="fmt"><span class="dot a"></span></td></tr>
+
+        <tr class="day-first"><td class="date">dom 27</td><td class="time">12:00</td><td class="num">44</td><td class="name"><b>Qué significa vivir despierto</b> <i>· el argumento grande</i></td><td class="fmt"><span class="dot v"></span></td></tr>
+
+        <tr class="day-first"><td class="date">lun 28</td><td class="time">10:00</td><td class="num">45</td><td class="name"><b>El “ya lo haré luego”</b></td><td class="fmt"><span class="dot a"></span></td></tr>
+        <tr><td class="date">lun 28</td><td class="time">13:00</td><td class="num">46</td><td class="name"><b>El camino por fases</b> <i>· S.E.R. + fase cero</i></td><td class="fmt"><span class="dot i"></span><span class="dot a"></span></td></tr>
+        <tr><td class="date">lun 28</td><td class="time">19:00</td><td class="num">47</td><td class="name"><b>Presenta el audio</b></td><td class="fmt"><span class="dot t"></span></td></tr>
+        <tr><td class="date">lun 28</td><td class="time">19:01</td><td class="num">48</td><td class="name"><b>Por qué existe esto</b> <span class="flag">▲ sin guion</span></td><td class="fmt"><span class="dot a"></span></td></tr>
+        <tr><td class="date">lun 28</td><td class="time">22:00</td><td class="num">49</td><td class="name"><b>Buenas noches</b> <span class="flag">▲ esa noche</span></td><td class="fmt"><span class="dot i"></span><span class="dot a"></span></td></tr>
+
+        <tr class="day-first"><td class="date">mar 29</td><td class="time">10:00</td><td class="num">50</td><td class="name"><b>Hoy cerramos</b> <i>· se abre con sentimiento</i></td><td class="fmt"><span class="dot i"></span><span class="dot a"></span></td></tr>
+        <tr><td class="date">mar 29</td><td class="time">13:00</td><td class="num">51</td><td class="name"><b>El último vídeo</b> <i>· para quién no es</i></td><td class="fmt"><span class="dot v"></span></td></tr>
+        <tr><td class="date">mar 29</td><td class="time">18:00</td><td class="num">52</td><td class="name"><b>Seis horas, con perspectiva</b></td><td class="fmt"><span class="dot i"></span></td></tr>
+        <tr><td class="date">mar 29</td><td class="time">22:30</td><td class="num">53</td><td class="name"><b>Hora y media</b></td><td class="fmt"><span class="dot i"></span></td></tr>
+        <tr><td class="date">mar 29</td><td class="time">23:15</td><td class="num">54</td><td class="name"><b>Cuarenta y cinco minutos</b></td><td class="fmt"><span class="dot t"></span></td></tr>
+        <tr><td class="date">mar 29</td><td class="time">23:45</td><td class="num">55</td><td class="name"><b>La bifurcación</b> <i>· maktub</i></td><td class="fmt"><span class="dot i"></span></td></tr>
+
+        <tr class="day-first"><td class="date">mié 30</td><td class="time">12:00</td><td class="num">56</td><td class="name"><b>Gracias</b> <i>· sin reproche</i></td><td class="fmt"><span class="dot a"></span></td></tr>
+        <tr><td class="date">mié 30</td><td class="time">18:00</td><td class="num">57</td><td class="name"><b>La lista prioritaria</b></td><td class="fmt"><span class="dot i"></span></td></tr>
+      </table>
+
+      <div class="clocks">
+        <div class="clock">
+          <div class="h">Encuesta</div>
+          <div class="v">lun 21 · noche</div>
+        </div>
+        <div class="clock">
+          <div class="h">Replay</div>
+          <div class="v">jue 24 · 23:59</div>
+        </div>
+        <div class="clock">
+          <div class="h">Barcelona</div>
+          <div class="v">vie 25 · 23:59</div>
+        </div>
+        <div class="clock">
+          <div class="h">Carrito</div>
+          <div class="v">mar 29 · 23:59</div>
+        </div>
+      </div>
+
+      <div class="notes">
+        <p><b>GRABAR EN EL MOMENTO</b> Pieza 32 la noche del 22 · pieza 49 la noche del 28 · piezas 10 y 48 de una toma y sin guion delante. Si se graban antes o leídas, se caen.</p>
+        <p><b>PENDIENTE</b> Contraseña y minuto exacto (Borja) · fotos de época, contador y Borja cansado (Álvaro) · enlaces (Ignacio) · herramienta que admita encuestas y reacciones.</p>
+        <p><b>SOLAPES QUERIDOS CON EL EMAIL</b> 22 sep 18:00/18:10 el enlace, por seguridad · 22 sep 22:15/22:30 el audio abre y el email desarrolla · 23 sep 09:00/10:00 oferta y replay, trabajos distintos.</p>
+        <p><b>OJO</b> El automático del email de la encuesta se corta el dom 20 a las 12:00. Desde ahí, la pieza 15 es la única vía para conseguir el documento. No desactivarla.</p>
+        <p><b>LA PIEZA 01 CARGA CON TODO</b> Quien entre el día 18 solo verá el mensaje fijado, no las difusiones anteriores. Por eso la bienvenida lleva dentro cita, enlace del calendario, encuesta y explicación del documento cerrado.</p>
+      </div>
+
+    </div>
+  </div>
+</div>
